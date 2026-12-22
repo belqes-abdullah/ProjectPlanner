@@ -38,8 +38,7 @@
 
 ### 1. شاشة البداية
 
-![شاشة البداية](screenshots/01_welcome.jpg)
-
+![شاشة البداية](screenshots/01_welcome.png)
 ### 2. شاشة إدخال بيانات المشروع
 
 ![شاشة إدخال بيانات المشروع](screenshots/02_input.png)
